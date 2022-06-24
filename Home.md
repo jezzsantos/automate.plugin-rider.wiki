@@ -1,1 +1,6 @@
-Welcome to the automate.plugin-rider wiki!
+Want to learn more, take a look at our [Documentation](https://jezzsantos.github.io/automate/)
+
+      ┌─┐┬ ┬┌┬┐┌─┐┌┬┐┌─┐┌┬┐┌─┐
+      ├─┤│ │ │ │ ││││├─┤ │ ├┤ 
+      ┴ ┴└─┘ ┴ └─┘┴ ┴┴ ┴ ┴ └─┘
+![Concept](https://github.com/jezzsantos/automate/raw/main/docs/Images/Concept.png)
